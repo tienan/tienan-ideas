@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="description" content="冯铁男，上海交通大学医学院临床医学研究院副研究员、首席统计师，信息与智能部主任。研究方向、学术论文、科研项目与动态。">
+<title>铁男的奇思妙想 · 冯铁男 Tienan Feng</title>
+<style>
+:root{--ink:#102e46;--blue:#184866;--body:#324d5e;--muted:#526675;--paper:#faf8f2;--line:#c9cfcc;--red:#ad3923;--sun:#d64b2d;--serif:Baskerville,"Iowan Old Style","Times New Roman","Songti SC","Noto Serif CJK SC","Source Han Serif SC",STSong,SimSun,serif;--sans:"Helvetica Neue","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;--gap:clamp(48px,5vw,82px);--head:80px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 14px)}
+body,h1,h2,h3,figure,p{margin:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.75 var(--sans);font-kerning:normal}
+::selection{background:#f5c8ad;color:var(--ink)}
+button,input{font:inherit;color:inherit;border:0;background:none;padding:0}
+button,a{cursor:pointer;touch-action:manipulation}
+button{min-height:44px;min-width:44px}
+a{color:inherit;text-decoration:none}
+button,a,.ico{transition:color .2s,background-color .2s,transform .2s,border-color .2s}
+a:hover,button:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+[hidden]{display:none!important}
+.wrap{width:min(86%,1280px);margin-inline:auto}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.skip:focus{position:fixed;top:10px;left:10px;z-index:12;background:var(--ink);color:white;padding:10px}
+header{position:sticky;z-index:5;top:0;background:var(--paper)}
+.bar,.brand,nav,.actions,.ctl,.caption,.group,.foot,.filters,.options,.meta,.finder{display:flex;align-items:center}
+.bar{height:var(--head);border-bottom:1px solid var(--line)}
+.brand{gap:12px;font:600 1.5rem/1 var(--serif);letter-spacing:-.03em;min-height:48px}
+.brand svg{width:45px;height:42px}
+nav{margin-left:auto;gap:clamp(22px,3vw,48px)}
+nav a{font-size:15px;display:grid;align-items:center;position:relative;height:44px;font-weight:500;letter-spacing:.04em}
+nav a[aria-current]::after{content:"";position:absolute;bottom:-2px;width:16px;left:calc(50% - 8px);height:2px;background:var(--sun)}
+.search-jump,#toggle{display:grid;place-items:center;width:44px;height:44px}
+.search-jump{margin-left:clamp(20px,3vw,44px);margin-right:-10px}
+.search-jump .ico{width:22px;height:22px}
+#toggle{display:none}
+.hero{display:grid;grid-template-columns:43% 57%;align-items:center;padding:clamp(42px,4.5vw,76px) 0;position:relative}
+.eyebrow{display:flex;align-items:center;gap:14px;color:var(--red);font-size:14px;font-weight:600;letter-spacing:.11em}
+.eyebrow:before{content:"";display:block;width:32px;height:2px;background:var(--sun)}
+h1{font:700 clamp(72px,7.3vw,112px)/1.1 var(--serif);letter-spacing:.075em;margin:27px 0 0 -.038em}
+.english{display:block;font:italic 400 clamp(34px,3.3vw,54px)/1.1 var(--serif);letter-spacing:-.028em;margin:8px 0 0 .06em;color:var(--blue)}
+.credential{margin-top:32px;font-size:clamp(16px,1.36vw,20px);line-height:1.95;color:var(--body);letter-spacing:.02em}
+.credential b{color:var(--ink);font-weight:600}
+.actions{gap:32px;margin-top:38px}
+.actions a{font-size:15px;font-weight:500;display:inline-flex;min-height:48px;align-items:center;gap:16px}
+.primary{color:var(--paper);background:var(--ink);padding:0 22px;border-radius:3px}
+.primary:hover{color:white;background:var(--red)}
+.secondary{border-bottom:1px solid var(--ink)}
+.secondary:hover{border-color:var(--red)}
+.actions a:hover .ico{transform:translateY(3px)}
+figure{position:relative;align-self:center;min-width:0}
+#etching{display:block;width:100%;height:auto;overflow:visible}
+.caption{margin:6px 0 0 8%;justify-content:space-between}
+.group{gap:8px}
+.ctl{justify-content:center;border:1px solid #8697a1;border-radius:50%;width:44px;height:44px}
+.ctl:hover{color:var(--paper);background:var(--ink);border-color:var(--ink)}
+.caption a{display:flex;align-items:center;gap:12px;min-height:44px;font-size:14px;letter-spacing:.04em}
+.caption .count{font:italic 19px var(--serif);letter-spacing:.05em;color:var(--red)}
+.caption .count:after{content:"";display:inline-block;width:36px;border-top:1px solid var(--red);vertical-align:middle;margin-left:14px}
+.caption .ico{width:16px;height:16px}
+.ctl .ico{width:20px;height:20px}
+section{border-top:1px solid var(--ink);padding:var(--gap) 0}
+h2{font:700 clamp(30px,2.65vw,44px)/1.3 var(--serif);letter-spacing:.05em}
+h3{text-wrap:balance;font:700 clamp(21px,1.65vw,26px)/1.55 var(--serif)}
+h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+h3 .ico{vertical-align:-.06em;color:var(--red);width:.82em;height:.82em}
+h3 a:hover .ico{transform:translate(2px,-2px)}
+article p,.intro{color:var(--body);margin-top:10px;line-height:1.9}
+.intro{max-width:46em;font-size:17px}
+#research{padding-top:calc(var(--gap)*.78)}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:6%;margin-top:34px}
+.topic{position:relative}
+.emblem svg{width:76px;height:60px;display:block;margin:0 0 20px}
+.topic h3 a{display:inline-block;min-height:44px}
+.topic p{margin-top:5px}
+.filters{justify-content:space-between;gap:20px;flex-wrap:wrap;margin:24px 0 0}
+.options{gap:clamp(10px,2vw,32px);flex-wrap:wrap}
+.options button{font-size:15px;color:var(--body);border-bottom:2px solid transparent}
+.options button:hover,.options button[aria-pressed=true]{color:var(--red);border-color:var(--red)}
+.options button[aria-pressed=true]{font-weight:600}
+.finder{gap:12px;border:1px solid #8998a2;padding:0 14px;border-radius:3px;min-height:46px}
+.finder:focus-within{outline:2px solid var(--red)}
+input[type=search]{width:15em;max-width:100%;outline:0}
+input::placeholder{color:var(--muted)}
+#summary{font-size:14px;color:var(--muted);margin:18px 0}
+.entry{display:grid;grid-template-columns:20% minmax(0,1fr);border-top:1px solid var(--line);padding:30px 0;overflow-wrap:anywhere}
+.entry:last-of-type{padding-bottom:0}
+.year,.date{font:400 30px/1.35 var(--serif);color:var(--red);padding-right:20px}
+.date{font-size:24px}
+.original{text-wrap:pretty;font:400 18px/1.5 var(--serif);color:var(--muted);margin-top:6px}
+.meta{gap:6px 20px;flex-wrap:wrap;color:var(--muted);font-size:14px;margin-top:12px}
+.meta strong{font-weight:500;color:var(--blue)}
+.meta span{position:relative}
+.meta span:before{content:"";position:absolute;left:-11px;top:44%;border:1.5px solid #9faeae;border-radius:50%}
+#more,#clear{display:block;margin:30px auto 0;border:1px solid var(--ink);padding:0 24px;border-radius:3px}
+#more:hover,#clear:hover{background:var(--ink);color:white}
+.block{display:grid;grid-template-columns:24% minmax(0,1fr)}
+.block .entry{grid-template-columns:24% minmax(0,1fr)}#projects .entry{grid-template-columns:minmax(220px,27%) minmax(0,1fr)}#projects .date{white-space:nowrap;font-size:clamp(19px,1.6vw,24px)}
+.block .entry:first-child{border:none;padding-top:6px}
+#news .entry{position:relative;border:none;padding:6px 0 36px 34px}
+#news .entry:before{content:"";border:2px solid var(--red);position:absolute;left:0;top:18px;border-radius:50%;width:7px;height:7px}
+#news .entry:first-child:before{background:var(--red)}
+#news .entry:not(:last-child):after{content:"";position:absolute;left:5px;top:29px;bottom:-18px;border-left:1px solid #b1bdbf}
+#news .entry:last-child{padding-bottom:0}
+.foot{border-top:1px solid var(--ink);padding:28px 0 42px;justify-content:space-between;gap:15px;color:var(--body);font-size:14px}
+.foot a{min-height:44px;display:flex;align-items:center;gap:12px;white-space:nowrap}
+@media(max-width:1050px){
+.wrap{width:90%}.hero{grid-template-columns:46% 54%}.credential{letter-spacing:0}.caption{margin-left:3%}.filters{gap:14px}.block{grid-template-columns:21% 79%}.block .entry{grid-template-columns:28% minmax(0,1fr)}.date{font-size:21px}
+}
+@media(max-width:880px){
+:root{--head:68px}.brand{font-size:1.32rem;gap:8px}.brand svg{width:40px}nav{gap:18px}nav a{font-size:14px}
+.search-jump{margin-left:12px}.credential{font-size:15px}.actions{gap:22px;margin-top:30px}.actions a{gap:10px}.primary{padding:0 16px}
+.hero{grid-template-columns:48% 52%}.caption .count:after{width:14px;margin-left:8px}.caption a{gap:8px}.eyebrow{font-size:13px}
+.block{display:block}.block h2{margin-bottom:28px}.topics{gap:4%}.topic p{font-size:15px}
+}
+@media(max-width:750px){
+.wrap{width:88%}.hero{display:flex;align-items:stretch;flex-direction:column;padding:38px 0 25px}.search-jump{margin-left:auto;margin-right:4px}
+#toggle{display:grid;margin-right:-9px}nav{display:none;position:absolute;top:var(--head);left:0;right:0;background:var(--paper);padding:8px 6% 20px;border-bottom:1px solid var(--ink)}
+nav.open{display:block;max-height:calc(100dvh - var(--head));overflow-y:auto}nav a{height:50px;font-size:16px}nav a[aria-current]{color:var(--red)}nav a[aria-current]:after{display:none}
+h1{font-size:clamp(60px,16vw,88px);margin-top:17px}.english{font-size:clamp(30px,7vw,40px);margin-top:3px}
+.credential{margin-top:20px;line-height:1.8}.actions{margin-top:22px;gap:26px}
+figure{width:100%;max-width:510px;margin:24px auto 0}.caption{margin:6px 0 0}.topics{display:block;margin-top:25px}
+.topic{display:grid;grid-template-columns:64px auto;column-gap:20px}.topic+.topic{margin-top:28px}.emblem{grid-row:span 2}
+.emblem svg{width:62px;height:52px;margin:0}.topic h3{line-height:1.3}.topic h3 a{min-height:44px}.topic p{margin-top:0}
+.entry,.block .entry{display:block;padding:24px 0}.year,.date{font-size:21px;margin-bottom:8px}
+#news .entry{padding-left:26px}.filters{align-items:stretch;flex-direction:column}.options{gap:4px 16px}.options button{font-size:14px}
+input[type=search]{width:100%;min-width:0}.caption a{font-size:13px}.foot{font-size:13px}.foot span{max-width:14em}
+}
+@media(max-width:400px){
+.wrap{width:90%}.options{gap:2px 9px}.options button{font-size:13px}.eyebrow{font-size:12px}.topic{grid-template-columns:50px auto;column-gap:15px}.emblem svg{width:48px;height:42px}.caption .count:after{display:none}.actions{gap:20px}.actions a{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media print{header,.actions,.caption,.filters,#summary,#more,#clear,.foot a,.ico{display:none!important}.wrap{width:100%}.paper[hidden]{display:grid!important}body{background:white;color:#000}.entry{break-inside:avoid}section{padding:24px 0}}
+.brand span{font:600 clamp(17px,1.65vw,23px)/1.25 var(--serif);letter-spacing:.035em;white-space:nowrap}
+@media(max-width:370px){.brand svg{width:30px}.brand{gap:6px}.brand span{font-size:16px}}
+</style>
+<noscript><style>.filters,.search-jump,#toggle,.caption,.emblem{display:none}.topic{display:block}@media(max-width:750px){header{position:static}.bar{display:block;height:auto}.brand{height:60px}nav{position:static;display:flex;padding:0 0 8px;gap:14px;flex-wrap:wrap;overflow:auto;border:none}nav a{font-size:14px;height:40px}nav a:first-child{display:none}html{scroll-padding-top:8px}}</style></noscript>
+</head>
+<body id="top">
+<a href="#main" class="skip">跳至正文</a>
+<header><div class="wrap bar">
+  <a class="brand" href="#top" aria-label="铁男的奇思妙想 · 冯铁男学术主页">
+    <svg viewBox="0 0 56 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2.15" stroke-linecap="round">
+      <path d="M2 35C15 35 16 8 27 8S40 35 54 35 M2 40C16 40 17 15 27 15S39 40 54 40 M11 42C20 39 21 22 27 22S34 39 45 42 M19 43C24 40 24 29 27 29S31 40 36 43"/></g>
+      <circle fill="var(--sun)" cx="45" cy="11" r="5.5"/>
+    </svg><span>铁男的奇思妙想</span>
+  </a>
+  <nav id="nav" aria-label="主页导航"><a href="#top" aria-current="location">首页</a><a href="#research">研究方向</a><a href="#papers">精选论文</a><a href="#projects">科研项目</a><a href="#news">学术动态</a></nav>
+  <a class="search-jump" href="#search" aria-label="搜索论文"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.4"/><path d="m16 16 5 5"/></svg></a>
+  <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="导航菜单"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20M2 12h20M2 19h20"/></svg></button>
+</div></header>
+<main class="wrap" id="main">
+<div class="hero">
+  <div class="profile">
+    <div class="eyebrow">临床研究方法学 · 生物统计学</div>
+    <h1>冯铁男<span class="english" lang="en">Tienan Feng</span></h1>
+    <div class="credential"><b>上海交通大学医学院临床医学研究院</b><br>副研究员、首席统计师<br>信息与智能部主任</div>
+    <div class="actions">
+      <a class="primary" href="#papers">浏览论文 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7"/></svg></a>
+      <a class="secondary" href="#research">研究方向 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19h14V5"/></svg></a>
+    </div>
+  </div>
+  <figure>
+    <svg id="etching" aria-label="以统计曲线描绘山峦与日轮的插图" role="img" viewBox="0 0 700 458">
+      <defs>
+        <path id="ridge" d="M0 305 Q90 245 120 255 C262 270 228 102 310 102 S375 298 505 224 S640 265 700 240"/>
+        <g id="band"><use href="#ridge"/><use href="#ridge" y="4"/><use href="#ridge" y="8"/><use href="#ridge" y="12"/><use href="#ridge" y="16"/><use href="#ridge" y="20"/></g>
+      </defs>
+      <circle cx="350" cy="227" r="206" stroke="#9cb1bb" fill="none"/>
+      <circle cx="475" cy="102" r="56" fill="#d64b2d"/>
+      <g fill="none" stroke="#184866" stroke-width="1.35">
+        <use href="#band"/><use href="#band" y="24"/><use href="#band" y="48"/><use href="#band" y="72"/><use href="#band" y="96"/>
+        <g transform="translate(700 200) scale(-1 .65)"><use href="#band"/><use href="#band" y="24"/><use href="#band" y="48"/></g>
+      </g>
+      <ellipse cx="351" cy="248" rx="319" ry="115" transform="rotate(-19 351 248)" stroke="#bd5231" fill="none"/>
+    </svg>
+    <figcaption class="caption">
+      <a href="#papers" id="theme" class="topic-link" data-category="方法学与教育" aria-live="polite" aria-atomic="true"><span class="count">01</span><span id="caption">方法学与教育</span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      <div class="group">
+        <button class="ctl" id="prev" aria-label="上一个研究主题"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+        <button class="ctl" id="next" aria-label="下一个研究主题"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+      </div>
+    </figcaption>
+  </figure>
+</div>
+<section id="research">
+  <h2>研究方向</h2><p class="intro">我关注临床医师怎样把诊疗中的疑问变成可检验的研究问题。我的工作从研究方案设计和生物统计出发，延伸到医学数据治理与人工智能应用。</p>
+  <div class="topics"><article class="topic"><div class="emblem" aria-hidden="true"></div>
+    <h3><a class="topic-link" data-category="方法学与教育" href="#papers">方法学与教育 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+    <p>从具体方案出发，研究医师需要哪些训练，以及怎样通过真实任务评价学习效果。</p></article><article class="topic"><div class="emblem" aria-hidden="true"></div>
+    <h3><a class="topic-link" data-category="临床研究" href="#papers">临床研究 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+    <p>参与多中心临床试验和真实世界研究，关注对照选择、结局定义与统计推断。</p></article><article class="topic"><div class="emblem" aria-hidden="true"></div>
+    <h3><a class="topic-link" data-category="医学人工智能" href="#papers">医学人工智能 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3>
+    <p>研究临床数据如何支持预测和决策，以及在人工智能辅助下，哪些判断需要研究者亲自把关。</p></article></div>
+</section>
+<section id="papers">
+  <h2>精选论文</h2>
+  <div class="filters">
+    <div class="options" role="group" aria-label="按研究方向筛选论文"><button data-category="" aria-pressed="true">全部</button><button data-category="方法学与教育" aria-pressed="false">方法学与教育</button><button data-category="临床研究" aria-pressed="false">临床研究</button><button data-category="医学人工智能" aria-pressed="false">医学人工智能</button></div>
+    <label class="finder"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7.4"/><path d="m16 16 5 5"/></svg><input type="search" placeholder="题名、期刊、年份或关键词" id="search" aria-label="搜索论文"></label>
+  </div>
+  <p id="summary" role="status"></p>
+  <div id="results"><article class="entry paper" data-type="医学人工智能">
+      <div class="year">2026</div>
+      <div><h3><a href="https://tjyxxb.ijournals.cn/tjyxxb/article/abstract/20260501" target="_blank" rel="noopener noreferrer">面向临床研究的生成式人工智能体系研究 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>从选题评估到报告写作，梳理六类研究任务，讨论工具辅助与研究者科学判断的分工。</p>
+      <div class="meta"><strong>同济大学学报（医学版）</strong><span>通信作者</span><span>医学人工智能</span></div></div>
+    </article><article class="entry paper" data-type="临床研究">
+      <div class="year">2026</div>
+      <div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/41811299/" target="_blank" rel="noopener noreferrer">首发精神病患者首次抗精神病药治疗失败后的氯氮平治疗 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p class="original" lang="en">Clozapine After 1 Failed Antipsychotic Drug Trial in First-Episode Psychosis: A Randomized Clinical Trial</p><p>在国内七个中心开展序贯随机试验，分别观察症状应答和因任何原因停药的时间。</p>
+      <div class="meta"><strong>JAMA Psychiatry（美国医学会精神病学杂志）</strong><span>首席统计师</span><span>临床研究</span></div></div>
+    </article><article class="entry paper" data-type="医学人工智能">
+      <div class="year">2025</div>
+      <div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/39722253/" target="_blank" rel="noopener noreferrer">预测儿童膜周部室间隔缺损自然闭合的中国多中心研究 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p class="original" lang="en">Leveraging artificial intelligence for predicting spontaneous closure of perimembranous ventricular septal defect in children: a multicentre, retrospective study in China</p><p>利用六家中心的资料，研究能否从超声报告和随访记录预测缺损在不同年限内自然闭合的可能性。</p>
+      <div class="meta"><strong>The Lancet Digital Health（柳叶刀·数字健康）</strong><span>共同第一作者，署名第二</span><span>医学人工智能</span></div></div>
+    </article><article class="entry paper" data-type="方法学与教育">
+      <div class="year">2024</div>
+      <div><h3><a href="https://xuebao.shsmu.edu.cn/CN/abstract/abstract13945.shtml" target="_blank" rel="noopener noreferrer">医学院校临床研究水平提升的策略探讨——上海交通大学医学院临床研究的现状分析与实践探索 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>结合临床研究论文、项目注册和人员队伍资料，分析医学院与附属医院怎样共同支持研究者。</p>
+      <div class="meta"><strong>上海交通大学学报（医学版）</strong><span>第三作者</span><span>方法学与教育</span></div></div>
+    </article><article class="entry paper" data-type="医学人工智能">
+      <div class="year">2024</div>
+      <div><h3><a href="https://www.yxxxx.ac.cn/yxxxx/article/pdf/20240515" target="_blank" rel="noopener noreferrer">基于标准化理论的区域临床研究数据平台构建 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>讨论不同医疗机构怎样统一数据定义，为跨院临床研究提供可比较的信息。</p>
+      <div class="meta"><strong>医学信息学杂志</strong><span>通信作者</span><span>医学人工智能</span></div></div>
+    </article><article class="entry paper" data-type="临床研究">
+      <div class="year">2023</div>
+      <div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/37393291/" target="_blank" rel="noopener noreferrer">他汀类药物使用与脂蛋白（a）升高的关联 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p class="original" lang="en">Association of statin use and increase in lipoprotein(a): a real-world database research</p><p>基于多家医院的既往数据，通过倾向评分匹配构造可比人群，考察用药与血脂指标变化之间的关联。</p>
+      <div class="meta"><strong>European Journal of Medical Research（欧洲医学研究杂志）</strong><span>第一作者</span><span>临床研究</span></div></div>
+    </article><article class="entry paper" data-type="方法学与教育">
+      <div class="year">2022</div>
+      <div><h3><a href="https://doi.org/10.3760/cma.j.cn116021-20200209-00718" target="_blank" rel="noopener noreferrer">中美关于临床医师临床研究方法学素养培训的比较研究 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>围绕临床医师的方法学素养，比较中国和美国的临床研究培训。</p>
+      <div class="meta"><strong>中华医学教育探索杂志</strong><span>第一作者</span><span>方法学与教育</span></div></div>
+    </article><article class="entry paper" data-type="临床研究">
+      <div class="year">2020</div>
+      <div><h3><a href="https://pubmed.ncbi.nlm.nih.gov/33199421/" target="_blank" rel="noopener noreferrer">克罗恩病末端回肠炎手术联合药物治疗的随机对照试验方案 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>比较手术联合英夫利西单抗与单用英夫利西单抗的研究方案，预先界定两组在十二个月时的内镜缓解标准。</p>
+      <div class="meta"><strong>BMJ Open（英国医学杂志开放版）</strong><span>共同第一作者</span><span>临床研究</span></div></div>
+    </article><article class="entry paper" data-type="方法学与教育">
+      <div class="year">2017</div>
+      <div><h3><a href="https://ccj.pku.edu.cn/Article/info?aid=201424435" target="_blank" rel="noopener noreferrer">大学附属医院医师临床研究能力与培训需求分析 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>通过上海某高校十三家附属医院的507份有效问卷，分析医师自报的研究困难和希望获得的培训。</p>
+      <div class="meta"><strong>中华医学科研管理杂志</strong><span>第三作者</span><span>方法学与教育</span></div></div>
+    </article><article class="entry paper" data-type="方法学与教育">
+      <div class="year">2016</div>
+      <div><h3><a href="https://yizhe.dmu.edu.cn/article/id/6412e6c6fa89b2af1f8755a8" target="_blank" rel="noopener noreferrer">临床医生如何开展临床科研的探讨 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>讨论如何从临床疑问或既有数据出发，确定研究问题、研究设计和统计分析路径。</p>
+      <div class="meta"><strong>医学与哲学</strong><span>第一作者</span><span>方法学与教育</span></div></div>
+    </article><article class="entry paper" data-type="方法学与教育">
+      <div class="year">2014</div>
+      <div><h3><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0093889" target="_blank" rel="noopener noreferrer">四所乡村医院医师影像诊断技能的一年期培训评价 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p class="original" lang="en">Evaluation of an Intervention to Improve Skills in Diagnostic Radiology of Rural Physicians over One Year in Four Rural Hospitals</p><p>通过对照和多次测评，分别考察报告书写、影像描述、诊断及处理选择等环节的变化。</p>
+      <div class="meta"><strong>PLOS ONE（公共科学图书馆综合期刊）</strong><span>共同第一作者，署名第一</span><span>方法学与教育</span></div></div>
+    </article></div>
+  <button id="more" hidden></button><button id="clear" hidden>清除筛选</button>
+</section>
+<section id="projects" class="block"><h2>科研项目</h2><div><article class="entry"><div class="date">2024.09 — 2028.06</div>
+      <div><h3>心衰无创诊断设备临床研究的全流程管理</h3><p>项目负责人。围绕心力衰竭无创诊断设备，组织临床研究设计与实施管理。</p></div></article><article class="entry"><div class="date">2023.02 — 2027.05</div>
+      <div><h3>针灸促进大肠癌根治术术后胃肠功能康复临床研究</h3><p>承担项目设计与统计分析工作，研究如何在随机对照试验中评价术后恢复。</p></div></article><article class="entry"><div class="date">2024.10 — 2025.12</div>
+      <div><h3>基于临床研究提升临床医护人员综合能力的平台研发</h3><p>项目负责人。将临床研究中的实际任务用于医护人员能力培养。</p></div></article></div></section>
+<section id="news" class="block"><h2>学术动态</h2><div><article class="entry"><div class="date">2026.11</div>
+      <div><h3><a href="https://tjyxxb.ijournals.cn/tjyxxb/article/abstract/20260501" target="_blank" rel="noopener noreferrer">从选题到报告写作，研究者怎样使用生成式人工智能 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>《同济大学学报（医学版）》刊发《面向临床研究的生成式人工智能体系研究》。冯铁男担任通信作者，论文讨论了研究者在哪些环节需要保留科学判断。</p></div></article><article class="entry"><div class="date">2026.09</div>
+      <div><h3><a href="https://www.shsmu.edu.cn/news/info/1003/31051.htm" target="_blank" rel="noopener noreferrer">在“博乐讲堂”与研究生新生聊科研选题 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>在上海交通大学医学院海南国际医学中心第八期“博乐讲堂”上，冯铁男为2026级海南专项研究生主讲《怎么开启我的医学研究》，从如何发现值得研究的问题讲起。</p></div></article><article class="entry"><div class="date">2026.04.09</div>
+      <div><h3><a href="https://www.shsmu.edu.cn/icm/info/1004/2851.htm" target="_blank" rel="noopener noreferrer">与慕尼黑工业大学来访学者交流临床研究方法 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>在上海交通大学医学院临床医学研究院的座谈会上，冯铁男和魏玥向来访学者介绍了团队的科研工作，内容涉及真实世界研究和人工智能在临床研究中的应用。</p></div></article><article class="entry"><div class="date">2026.03.23</div>
+      <div><h3><a href="https://www.shsmu.edu.cn/icm/info/1004/2802.htm" target="_blank" rel="noopener noreferrer">首发精神分裂症多中心试验如何落实随机分组 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>上海交通大学医学院临床医学研究院报道了这项比较不同序贯治疗方案的临床试验。冯铁男担任首席统计师，参与样本量计算，并借助随机化工具让各研究中心按统一方案分组。</p></div></article><article class="entry"><div class="date">2026.01.29</div>
+      <div><h3><a href="https://www.bbmu.edu.cn/info/1037/77263.htm" target="_blank" rel="noopener noreferrer">出席蚌埠医科大学临床研究培训会 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>1月29日至30日，冯铁男出席蚌埠医科大学举办的研究者发起的临床研究培训会。与会专家结合具体案例，讨论了研究方案设计、病例风险管理和真实世界数据的应用。</p></div></article><article class="entry"><div class="date">2025.04.11</div>
+      <div><h3><a href="https://www.shsmu.edu.cn/news/info/1006/28128.htm" target="_blank" rel="noopener noreferrer">从超声报告预测儿童室间隔缺损自然闭合的时间 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>上海交通大学医学院报道了附属新华医院团队的一项研究，研究者用六家医院的超声报告预测儿童膜周部室间隔缺损自然闭合的概率和时间。冯铁男是论文共同第一作者，参与了多中心研究方案的设计与实施。</p></div></article><article class="entry"><div class="date">2025.04.03</div>
+      <div><h3><a href="https://www.shsmu.edu.cn/icm/info/1004/2484.htm" target="_blank" rel="noopener noreferrer">现场演示如何用生成式人工智能起草临床研究方案 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p>在上海交通大学医学院临床研究中心的系列培训中，冯铁男主讲《人工智能工具在临床科研中的应用》。他以起草研究方案为例，说明研究者如何先理清研究思路，再借助工具提高写作效率。</p></div></article></div></section>
+</main>
+<footer class="wrap foot"><span>冯铁男 · 上海交通大学医学院临床医学研究院</span>
+  <a href="#top">回到顶部 <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m7 7-7-7-7 7"/></svg></a>
+</footer>
+<script>
+'use strict';
+const $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+const art = $('#etching');
+const {sin,cos,exp,PI} = Math;
+const circle = (x,y,r,fill,attrs='')=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" '+attrs+'/>';
+const stroke = (d,s,w,attrs='')=>'<path d="'+d+'" fill="none" stroke="'+s+'" stroke-width="'+w+'" '+attrs+'/>';
+function renderLandscape(i){
+  const skyX=[490,257,390][i], skyY=[92,88,94][i];
+  let svg='<defs><pattern id="stipples" width="7" height="7" patternUnits="userSpaceOnUse">'+circle(2,2,.85,'#8fa5ab')+'</pattern><linearGradient id="bleed"><stop stop-color="white" stop-opacity="0"/><stop offset=".06" stop-color="white" stop-opacity=".24"/><stop offset=".175" stop-color="white"/><stop offset=".825" stop-color="white"/><stop offset=".94" stop-color="white" stop-opacity=".24"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="edge"><rect width="700" height="458" fill="url(#bleed)"/></mask></defs>';
+  svg+=circle(353,226,201,'url(#stipples)','opacity=".52"')+circle(353,226,201,'none','stroke="#7894a0" stroke-width=".85"')+circle(353,226,219,'none','stroke="#a1aead" stroke-width=".9" stroke-dasharray="1.5 5"');
+  svg+=stroke('M65 226H654M353 2V451','#809598',.8,'stroke-dasharray="4 5"');
+  for(let a=0;a<360;a+=3){
+    const t=a*PI/180, k=a%15===0?210:205;
+    svg+=stroke('M'+(353+201*cos(t))+' '+(226+201*sin(t))+'L'+(353+k*cos(t))+' '+(226+k*sin(t)),'#788d96',.8);
+  }
+  svg+='<g id="sun">'+circle(skyX,skyY,55,'var(--sun)')+circle(skyX,skyY,64,'none','stroke="#ba5437" stroke-width=".85" stroke-dasharray="1 3.5"')+'</g>';
+  svg+='<g mask="url(#edge)">';
+  const gauss=(x,m,r)=>exp(-((x-m)**2)/(r*r));
+  const profiles=[
+    (x,t)=>254-102*gauss(x,490-130*t,100)-74*gauss(x,211+80*t,78)-17*sin(x/38+1.7*t)+170*t,
+    (x,t)=>290-202*gauss(x,[305,427,221][i]+93*t,83+28*t)*(1-.72*t)-62*gauss(x,520-30*t,94)-42*gauss(x,144-30*t,58)+128*t+10*sin(x/44-3*t),
+    (x,t)=>318-114*gauss(x,[536,166,432][i]-90*t,110+30*t)*(1-.67*t)-45*gauss(x,178+130*t,102)+116*t-12*sin(x/65+t*5),
+    (x,t)=>357-71*gauss(x,245+145*t,104+30*t)*(1-.54*t)+87*t-18*sin(x/65+t*3)
+  ];
+  for(let layer=0;layer<4;layer++){
+    const n=[58,82,68,51][layer], ink=['#648a9b','#1b526e','#123e59','#092c48'][layer];
+    let paths='', edge='';
+    for(let j=0;j<=n;j++){
+      const t=j/n;
+      let d='';
+      for(let x=0;x<=700;x+=4){
+        const xx=x+7*sin(3*t+x/80), v=profiles[layer](xx,t)+4*sin(x/17+2*t+layer)+1.2*sin(x/9-3*t)+.5*sin(x/5+3*t);
+        const y=300+(v-300)*Math.pow(Math.max(0,sin(PI*x/700)),.50);
+        d+=(x?'L':'M')+x+' '+y.toFixed(1);
+      }
+      if(!j)edge=d;
+      paths+=stroke(d,ink,layer===0?.76:.93+.24*t);
+    }
+    svg+='<path d="'+edge+'L700 475H0Z" fill="var(--paper)"/>'+paths;
+  }
+  svg+='</g>';
+  svg+='<g fill="none" stroke="#bd5231" stroke-width="1.15" transform="rotate(-19 351 248)"><ellipse cx="351" cy="248" rx="319" ry="115" stroke-dasharray="1.5 4"/><path d="M32 248a319 115 0 0 0 638 0"/></g>';
+  for(const [x,y] of [[111,168],[585,80],[86,374],[618,349]])svg+=stroke('M'+(x-5)+' '+y+'h10m-5 -5v10','#537586',1.3);
+  for(const a of [0.25,1.3,2.35,4.2,5.4]){
+    const dx=319*cos(a),dy=115*sin(a),x=351+dx*cos(.3316)+dy*sin(.3316),y=248+dy*cos(.3316)-dx*sin(.3316);
+    svg+=circle(x,y,5.2,'var(--sun)','stroke="var(--paper)" stroke-width="2"');
+  }
+  art.innerHTML=svg;
+}
+let scene=0;
+const titles=$$('.topic h3 a').map(a=>a.dataset.category);
+function switchScene(by){
+  scene=(scene+by+titles.length)%titles.length;
+  renderLandscape(scene);
+  $('#caption').textContent=titles[scene];
+  $('.count').textContent='0'+(scene+1);
+  $('#theme').dataset.category=titles[scene];
+  if(!reduced.matches && art.animate)art.animate([{opacity:.4},{opacity:1}],{duration:350,easing:'ease-out'});
+}
+$('#next').onclick=()=>switchScene(1);
+$('#prev').onclick=()=>switchScene(-1);
+renderLandscape(0);
+$$('.emblem').forEach((el,i)=>{
+  let svg='<svg viewBox="0 0 80 60">';
+  for(let n=0;n<12;n++){
+    if(i===0)svg+=stroke('M2 '+(44+n)+'C28 '+(44+n)+' '+(17+2*n)+' '+(5+3*n)+' 38 '+(5+3*n)+'S53 '+(44+n)+' 78 '+(44+n),'var(--blue)',1.1);
+    if(i===1)svg+=stroke('M2 '+(14+n*2.5)+'C32 '+(-24+n*3)+' 45 '+(84-n*3)+' 78 '+(37-n*2.4),'var(--blue)',1.1);
+    if(i===2)svg+='<ellipse cx="40" cy="30" rx="31" ry="14" stroke="var(--blue)" fill="none" transform="rotate('+(n*11-65)+' 40 30)"/>';
+  }
+  el.innerHTML=svg+circle([61,40,40][i],[12,28,30][i],4.6,'var(--sun)')+'</svg>';
+});
+const search=$('#search'), more=$('#more'), clear=$('#clear');
+const papers=$$('.paper'), options=$$('.options button'), PAGE=5;
+let category='', limit=PAGE;
+const normalize=s=>s.normalize('NFKC').toLowerCase().replace(/\s+/g,'');
+const index=papers.map(p=>normalize(p.textContent));
+function update(){
+  const words=search.value.trim().split(/\s+/).map(normalize);
+  let count=0;
+  papers.forEach((p,i)=>{
+    const match=(!category || p.dataset.type===category) && words.every(word=>index[i].includes(word));
+    p.hidden=!(match && ++count<=limit);
+  });
+  options.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.category===category)));
+  $('#summary').textContent=count?'共 '+count+' 篇'+(count>limit?'，已显示前 '+limit+' 篇':''):'没有符合条件的论文';
+  more.hidden=count<=limit;
+  more.textContent='展开其余 '+Math.max(0,count-limit)+' 篇';
+  clear.hidden=count>0;
+}
+function select(c){
+  category=c;
+  limit=PAGE;
+  update();
+}
+search.oninput=()=>select(category);
+options.forEach(b=>b.onclick=()=>select(b.dataset.category));
+$$('.topic-link').forEach(a=>a.onclick=()=>{search.value='';select(a.dataset.category)});
+clear.onclick=()=>{search.value='';select('');search.focus()};
+more.onclick=()=>{
+  const old=papers.filter(p=>p.hidden);
+  limit=Infinity;
+  update();
+  old.find(p=>!p.hidden)?.querySelector('a')?.focus({preventScroll:true});
+};
+update();
+const nav=$('#nav'), toggle=$('#toggle');
+function showMenu(open){
+  nav.classList.toggle('open',open);
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.querySelector('path').setAttribute('d',open?'M4 4l16 16M20 4 4 20':'M2 5h20M2 12h20M2 19h20');
+}
+toggle.onclick=()=>{
+  const open=!nav.classList.contains('open');
+  showMenu(open);
+  if(open)nav.querySelector('a').focus();
+};
+document.addEventListener('focusin',e=>{if(nav.classList.contains('open')&&!nav.contains(e.target)&&!toggle.contains(e.target))showMenu(false)});
+document.addEventListener('click',e=>{if(!toggle.contains(e.target))showMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){showMenu(false);toggle.focus()}});
+$('.search-jump').onclick=e=>{
+  e.preventDefault();showMenu(false);
+  if(category)select('');
+  search.focus({preventScroll:true});$('#papers').scrollIntoView();
+};
+const links=$$('nav a'),sections=$$('main section');
+function mark(){
+  const nearEnd=scrollY+innerHeight>=document.documentElement.scrollHeight-3;
+  const current=nearEnd?sections.at(-1):sections.filter(s=>s.getBoundingClientRect().top<Math.min(200,innerHeight*.34)).at(-1);
+  const hash=current?'#'+current.id:'#top';
+  links.forEach(a=>a.hash===hash?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',mark,{passive:true});mark();
+</script>
+</body>
+</html>
