@@ -440,6 +440,20 @@ html[lang=en] .story-text h2{font-size:23px}
 <link rel="alternate" hreflang="zh-CN" href="https://tienan.github.io/tienan-ideas/">
 <link rel="alternate" hreflang="en" href="https://tienan.github.io/tienan-ideas/?lang=en">
 <script>if(new URLSearchParams(location.search).get('lang')==='en')document.documentElement.lang='en';</script>
+<style id="fiction-layout">
+.fiction-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:28px}
+.fiction-card{border-top:1px solid var(--line);padding:24px 0;min-width:0;overflow-wrap:anywhere}
+.fiction-card .fiction-link{display:inline-flex;align-items:center;min-height:44px;margin-top:14px;border-bottom:1px solid var(--line)}
+.fiction-source{margin-top:16px;font-size:14px;color:var(--muted)}
+.fiction-source a{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:750px){.fiction-grid{grid-template-columns:1fr;gap:12px}}
+</style>
+<style id="clinical-journey-layout">
+.clinical-journey{margin-top:22px;scroll-margin-top:calc(var(--head) + 18px)}
+#education .clinical-journey>summary{font-family:var(--serif);font-size:clamp(18px,1.65vw,23px);line-height:1.5}
+.career-prose{max-width:50rem;padding:0 0 8px;color:var(--body);overflow-wrap:anywhere}
+.career-prose p{margin-top:16px;font-size:16px;line-height:1.9}
+</style>
 </head>
 <body id="top">
 <a href="#main" class="skip"><span class="zh" lang="zh-CN">跳至正文</span><span class="en" lang="en">Skip to content</span></a>
@@ -525,6 +539,16 @@ html[lang=en] .story-text h2{font-size:23px}
 <article class="compact"><h3><span class="zh" lang="zh-CN">一种具有抗休克功能的多功能椅</span><span class="en" lang="en">A multifunctional chair with an anti-shock function</span></h3></article>
 <article class="compact"><h3><span class="zh" lang="zh-CN">车载实时智能疲劳监控及辅助装置</span><span class="en" lang="en">An in-vehicle device for real-time driver fatigue monitoring and assistance</span></h3></article></div></details>
 
+<details id="clinical-journey" class="clinical-journey"><summary id="clinical-journey-title"><span class="zh" lang="zh-CN">我是怎样走进临床研究的</span><span class="en" lang="en">How I Found My Way into Clinical Research</span></summary>
+<div class="career-prose">
+<p><span class="zh" lang="zh-CN">我母亲是医生，我从小在医院里长大。小时候，我觉得当医生好像没有那么有趣，反而觉得学数学很锻炼脑子，像是在给脑子做按摩。</span><span class="en" lang="en">My mother is a doctor, and I grew up in a hospital. As a child, being a doctor did not seem especially interesting to me. Mathematics seemed like exercise for my mind, like giving my brain a massage.</span></p>
+<p><span class="zh" lang="zh-CN">后来，我学了数学。硕士阶段开始学习编程，博士阶段学习生物信息学。但在博士期间，我其实没有想明白为什么要做科研，只是学了很多东西，也学得很杂。找工作时并不顺利，过程很波折，差点去了公司工作。后来，我看到了西门子和同济大学的联合博士后项目，就去了同济，也开始了自己为医学服务的“后半生”。</span><span class="en" lang="en">I studied mathematics, began learning programming during my master’s degree and studied bioinformatics for my doctorate. During my doctoral studies, I had not really worked out why I was doing research. I learned many different things, but they were scattered. My job search was difficult, with several setbacks, and I nearly went to work for a company. Then I came across a joint postdoctoral position offered by Siemens and Tongji University. I went to Tongji and began what I call the “second half” of my working life, serving medicine.</span></p>
+<p><span class="zh" lang="zh-CN">刚到同济时，我并不太懂临床研究，只知道统计和数据分析。仗着自己懂一点数学，就主动给医生提供服务。当时的想法很简单：发文章，求一份稳定的工作。</span><span class="en" lang="en">At Tongji, I did not yet understand clinical research very well. I knew statistics and data analysis. I knew some mathematics, so I offered my help to doctors. My aims were simple: publish papers and find a stable job.</span></p>
+<p><span class="zh" lang="zh-CN">这一“求”，就是五年。最终，我没有在同济留下来，后来去了上海交通大学医学院，进入了临床研究这个行业。</span><span class="en" lang="en">That search lasted five years. In the end, I did not stay at Tongji. I went on to Shanghai Jiao Tong University School of Medicine and entered the field of clinical research.</span></p>
+<p><span class="zh" lang="zh-CN">从同济阶段开始算起，我为医学服务已经有十五年了。</span><span class="en" lang="en">Counting from my time at Tongji, I have now spent fifteen years working in the service of medicine.</span></p>
+<p><span class="zh" lang="zh-CN">在系统参与临床研究机构建设的过程中，以前那些零散的经验和知识，才慢慢串联起来。有了临床研究的实际经验，我又开始思考那个问题：为什么要做科研？</span><span class="en" lang="en">Taking part in the overall development of clinical research institutions helped me connect knowledge and experience that had previously been scattered. As I gained practical experience in clinical research, I returned to a question: why do research?</span></p>
+<p><span class="zh" lang="zh-CN">现在，我的想法是，科研要推动生产力的发展。特别是临床研究，更要和实际结合。</span><span class="en" lang="en">I now believe that research should help advance productive forces. Clinical research, in particular, needs to be closely connected to practice.</span></p>
+</div></details>
 </div></section>
 <section id="papers"><h2><span class="zh" lang="zh-CN">论文与著作</span><span class="en" lang="en">Publications</span></h2>
 <p class="catalog-info"><span class="zh" lang="zh-CN">期刊论文 140 篇，其中中文 54 篇、英文 86 篇。另有会议论文 2 篇、会议摘要 3 则和书籍章节 1 篇。</span><span class="en" lang="en">140 journal articles (54 in Chinese and 86 in English), 2 conference papers, 3 meeting abstracts and 1 book chapter.</span></p>
@@ -1040,6 +1064,23 @@ html[lang=en] .story-text h2{font-size:23px}
 </details>
 </div>
 </section>
+<section id="fiction" aria-labelledby="fiction-title">
+<h2 id="fiction-title"><span class="zh" lang="zh-CN">小说创作</span><span class="en" lang="en">Fiction</span></h2>
+<p class="intro"><span class="zh" lang="zh-CN">在“守正异闻录”阅读两部中文连载小说。</span><span class="en" lang="en">Read two Chinese-language serial novels on Shouzheng Stories.</span></p>
+<div class="fiction-grid">
+<article class="fiction-card">
+<h3 lang="zh-CN"><a href="https://tienan.github.io/shouzheng-stories/meiji/">《明治未明》</a></h3>
+<p><span class="zh" lang="zh-CN">守正的历史穿越故事。</span><span class="en" lang="en">A historical time-travel story following Shouzheng.</span></p>
+<a class="fiction-link" href="https://tienan.github.io/shouzheng-stories/meiji/"><span class="zh" lang="zh-CN">阅读《明治未明》 →</span><span class="en" lang="en">Read the serial in Chinese →</span></a>
+</article>
+<article class="fiction-card">
+<h3 lang="zh-CN"><a href="https://tienan.github.io/shouzheng-stories/wan/">《一万年零一分钟》</a></h3>
+<p><span class="zh" lang="zh-CN">一枚玉简讲述它和陆远的修行经历。</span><span class="en" lang="en">A jade slip narrates its cultivation journey with Lu Yuan.</span></p>
+<a class="fiction-link" href="https://tienan.github.io/shouzheng-stories/wan/"><span class="zh" lang="zh-CN">阅读《一万年零一分钟》 →</span><span class="en" lang="en">Read the serial in Chinese →</span></a>
+</article>
+</div>
+<p class="fiction-source"><a href="https://tienan.github.io/shouzheng-stories/"><span class="zh" lang="zh-CN">进入守正异闻录 · 查看目录与更新</span><span class="en" lang="en">Open Shouzheng Stories · Contents and updates</span></a></p>
+</section>
 <section id="news" class="block"><h2><span class="zh" lang="zh-CN">报道与课程</span><span class="en" lang="en">News &amp; talks</span></h2><div>
 <div class="news-filter" role="group" aria-label="选择报道栏目" data-aria-zh="选择报道栏目" data-aria-en="Choose a section"><button data-news="all" aria-pressed="true"><span class="zh" lang="zh-CN">全部动态</span><span class="en" lang="en">All updates</span></button><button data-news="industry" aria-pressed="false"><span class="zh" lang="zh-CN">行业报道</span><span class="en" lang="en">Industry</span></button><button data-news="talk" aria-pressed="false"><span class="zh" lang="zh-CN">课程与讲座</span><span class="en" lang="en">Teaching</span></button><button data-news="replay" aria-pressed="false"><span class="zh" lang="zh-CN">视频回放</span><span class="en" lang="en">Replays</span></button></div>
 <article class="entry" data-news-group="other"><div class="date">2026.11</div><div><h3><a href="https://tjyxxb.ijournals.cn/tjyxxb/article/abstract/20260501" target="_blank" rel="noopener noreferrer"><span class="zh" lang="zh-CN">从选题到报告写作，研究者怎样使用生成式人工智能</span><span class="en" lang="en">How researchers use generative artificial intelligence, from the first question to the final report</span> <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></h3><p><span class="zh" lang="zh-CN">《同济大学学报（医学版）》刊发《面向临床研究的生成式人工智能体系研究》。冯铁男担任通信作者，论文讨论了研究者在哪些环节需要保留科学判断。</span><span class="en" lang="en">Our article in the Journal of Tongji University (Medical Science) examines where scientific judgment matters when using generative tools. I served as corresponding author.</span></p></div></article>
@@ -1072,7 +1113,7 @@ html[lang=en] .story-text h2{font-size:23px}
 </div></details>
 </div></section>
 </main>
-<footer class="wrap foot"><span><span class="zh" lang="zh-CN">冯铁男 · 上海交通大学医学院临床医学研究院</span><span class="en" lang="en">Tienan Feng · Institute of Clinical Medicine, Shanghai Jiao Tong University School of Medicine</span></span><a href="#top"><span class="zh" lang="zh-CN">回到顶部</span><span class="en" lang="en">Back to top</span> <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m7 7-7-7-7 7"/></svg></a></footer>
+<footer class="wrap foot"><span><span class="zh" lang="zh-CN">冯铁男 · 上海交通大学医学院临床医学研究院</span><span class="en" lang="en">Tienan Feng · Institute of Clinical Medicine, Shanghai Jiao Tong University School of Medicine</span></span><a href="#fiction"><span class="zh" lang="zh-CN">小说创作</span><span class="en" lang="en">Fiction</span></a><a href="#clinical-journey"><span class="zh" lang="zh-CN">临床研究之路</span><span class="en" lang="en">My path to clinical research</span></a><a href="#top"><span class="zh" lang="zh-CN">回到顶部</span><span class="en" lang="en">Back to top</span> <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m7 7-7-7-7 7"/></svg></a></footer>
 <script>
 'use strict';
 const $ = s => document.querySelector(s), $$ = s => Array.from(document.querySelectorAll(s));
@@ -1276,6 +1317,14 @@ function mark(){
   links.forEach(a=>a.hash===hash?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
 }
 addEventListener('scroll',mark,{passive:true});mark();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"78496a4e46e645728b961ffbdbc454c8"}'></script>
+<script id="clinical-journey-behavior">
+(()=>{
+ const story=document.getElementById('clinical-journey');
+ function reveal(){if(story&&location.hash==='#clinical-journey'){story.open=true;story.scrollIntoView({block:'start'});}}
+ addEventListener('hashchange',reveal);reveal();
+})();
 </script>
 </body>
 </html>
