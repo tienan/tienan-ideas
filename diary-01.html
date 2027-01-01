@@ -131,7 +131,17 @@ article h2:before{content:"";display:block;width:1.35em;height:2px;background:va
 .contents li{padding:2px 0}.contents li i{margin-top:6px}
 .by{flex-wrap:wrap}
 @media print{article h2{font-size:15pt}.chapter:after,article h2:before{display:none}}
-</style></head>
+</style><style id="guestbook-links">
+.guest-note{border-top:1px solid #d7d7cc;padding:16px 0 17px;display:flex;align-items:center;justify-content:space-between;gap:12px 18px;flex-wrap:wrap;font:400 15px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#51676d}
+.guest-note a.guest-action{color:#fffaf0;background:#174651;border:1px solid #174651;border-radius:5px;min-height:44px;padding:10px 20px;text-decoration:none;font-size:15px;line-height:1.6}
+.guest-note a.guest-action:hover,.guest-note a.guest-action:focus-visible{background:#0c323b;color:white}
+.guest-note a:not(.guest-action){color:#174651;text-underline-offset:5px}
+#clinical-journey .guest-note{margin-top:22px;padding-bottom:0}
+#relayout-jumps a[data-guest]{color:#953c27;font-weight:600}
+@media(max-width:480px){.guest-note{gap:8px}.guest-note a.guest-action{padding:10px 13px}}
+@media print{.guest-note,[data-guest]{display:none!important}}
+</style>
+</head>
 <body id="top"><header><div class="bar"><div class="brand"><a class="back" href="index.html#course"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span class="zh">铁男的奇思妙想</span><span class="en">Tienan’s Ideas</span></a><small><span class="zh">临床研究课</span><span class="en">Clinical research</span></small></div>
 <div class="controls"><button type="button" id="type" aria-label="放大正文" aria-pressed="false">Aa</button><button type="button" id="print"><span class="zh">打印</span><span class="en">Print</span></button></div></div><div id="prog"></div></header>
 <main class="frame"><aside>
@@ -182,7 +192,7 @@ article h2:before{content:"";display:block;width:1.35em;height:2px;background:va
 <p>要是往前走几步，趁着病人还没来，咱们就能坐下来商量了。这个数干吗要记？谁来记？病人来这一趟，在什么地方、做哪件事的时候，最方便把它记下来？</p>
 <p>当年翻开杂志，我一眼就看中了人家那几张表。后来我最想弄明白的，倒是还没有那张表的时候，人家都做了些什么。</p>
 </div>
-<div class="foot"><a href="preface.html">← 阅读序言</a><a href="index.html#course">临床研究课</a><a href="#top">回到篇首 ↑</a></div>
+<div class="guest-note"><a class="zh guest-action" lang="zh-CN" data-guest="diary-01" href="https://tienan-ideas-guestbook.tienan-weiq.chatgpt.site/?topic=diary-01">为本篇留言</a><a class="en guest-action" lang="en" data-guest="diary-01" href="https://tienan-ideas-guestbook.tienan-weiq.chatgpt.site/?topic=diary-01&amp;lang=en">Discuss this article</a><a class="zh " lang="zh-CN" data-guest="general" href="https://tienan-ideas-guestbook.tienan-weiq.chatgpt.site/?topic=general">全站留言板</a><a class="en " lang="en" data-guest="general" href="https://tienan-ideas-guestbook.tienan-weiq.chatgpt.site/?topic=general&amp;lang=en">All messages</a></div><div class="foot"><a href="preface.html">← 阅读序言</a><a href="index.html#course">临床研究课</a><a href="#top">回到篇首 ↑</a></div>
 </article></main>
 <script>
 const $=q=>document.querySelector(q),r=document.documentElement;
