@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="临床研究课　我的临床研究日记 · 我看了看表格，觉得这事我也能做">
+<meta name="author" content="冯铁男 Tienan Feng">
+<meta name="theme-color" content="#f9f7f1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline' https://static.cloudflareinsights.com; connect-src https://cloudflareinsights.com https://*.cloudflareinsights.com 'self'; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>我看了看表格，觉得这事我也能做｜我的临床研究日记 · 冯铁男</title>
+<style>
+:root{--bg:#f9f7f1;--ink:#133745;--copper:#ae4329;--sub:#51676d;--line:#d7d7cc;--book:"Noto Serif SC","Songti SC",STSong,SimSun,serif;--text:19px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",sans-serif}
+a,button{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:hover,button:hover{color:var(--copper)}:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
+button{cursor:pointer;border:0;background:none;padding:0;font:inherit}
+header{z-index:4;position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line)}
+#prog{width:0;position:absolute;height:2px;bottom:-1px;background:var(--copper)}
+.bar{display:flex;margin:auto;max-width:1360px;justify-content:space-between;align-items:center;height:76px;padding:0 5%}
+.back{font-size:16px;font-weight:600;display:inline-flex;align-items:center;gap:11px;white-space:nowrap}
+.back svg{width:18px}.brand{display:flex;align-items:center;gap:12px}
+.brand small{display:flex;align-items:center;font-size:14px;color:var(--sub);padding-left:14px;border-left:1px solid #babfb9}
+.controls{display:flex;gap:24px;align-items:center;font-size:14px}.controls button{height:44px;min-width:34px}
+#type{font:600 20px Georgia,serif;letter-spacing:-.02em}
+#type[aria-pressed=true]{color:var(--copper);text-decoration:underline;text-underline-offset:6px}
+html[lang^=zh] .en,html[lang=en] .zh{display:none!important}
+.frame{display:grid;grid-template-columns:minmax(232px,293px) minmax(0,665px);justify-content:center;align-items:start;gap:clamp(55px,8.1vw,126px);margin:0 auto;max-width:1330px;padding:69px 6% 96px}
+aside{position:sticky;top:123px}
+.cover{position:relative;background:#174752;color:#fbf0d7;aspect-ratio:.725;box-shadow:1px 1px 0 #bdb29a,3px 3px 0 #ece5d5,4px 4px 0 #cabfa7,6px 7px 0 #ebe3d2,7px 7px 0 #bdb7a4,12px 19px 26px #1a2a3024;transform:rotate(-2.8deg);margin:5px 8px 42px;isolation:isolate;overflow:hidden;container-type:inline-size}
+.cover:before,.cover:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none}
+.cover:after{background:linear-gradient(90deg,#051e274d,transparent 2%,#fffff036 3.5%,#00131b63 4.5%,#ffffff0d 5.4%,transparent 9%,transparent 95%,#07293312 100%)}
+.cover:before{opacity:.15;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='168' height='168'%3E%3Cfilter id='gr'%3E%3CfeTurbulence baseFrequency='.77' type='fractalNoise' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath filter='url(%23gr)' opacity='.85' d='M0 0h168v168H0z'/%3E%3C/svg%3E");mix-blend-mode:screen}
+.imprint{display:flex;justify-content:space-between;align-items:center;padding:9% 9% 0 12%;letter-spacing:.08em;font:500 3.7cqw/1.3 "Microsoft YaHei",sans-serif}
+.imprint i{height:1px;background:currentColor;flex:1;margin:0 7%;opacity:.6}
+.bookname{font:600 12.5cqw/1.34 var(--book);letter-spacing:.05em;margin:9% 0 0 12%}.bookname.en{font:normal 11.8cqw/.99 Georgia;letter-spacing:-.045em}
+.etch{position:absolute;width:100%;bottom:0;left:0;display:block}
+.contents{border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-size:14px}
+summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:52px}summary::-webkit-details-marker{display:none}
+summary:after{content:"＋";font-size:19px}details[open] summary:after{content:"−"}
+ol{padding:0;list-style:none;margin:0 0 16px;max-height:36vh;overflow:auto}
+li{padding:7px 0;display:flex;line-height:1.5;gap:12px;color:var(--sub);font-size:14px}
+li i{color:var(--copper);font:italic 16px/1.4 Georgia}
+.asideFoot{font-size:12px;color:var(--sub);margin-top:14px;line-height:1.7}
+.chapter{display:flex;align-items:center;gap:13px;color:var(--copper);font-size:14px;letter-spacing:.18em;font-weight:600}
+.chapter:after{content:"";height:1px;width:52px;background:var(--copper)}
+h1{font:600 clamp(32px,3.12vw,46px)/1.36 var(--book);margin:18px 0 17px;letter-spacing:.008em;text-wrap:balance}
+.by{font-size:14px;display:flex;align-items:center;gap:14px;color:var(--sub);margin-bottom:38px}
+.by a{font-weight:500;color:var(--ink);border-bottom:1px solid #bec4bd}
+.by .badge{margin-left:auto;color:var(--copper);font-size:12px;letter-spacing:.05em}
+article p{font:var(--text)/2.03 var(--book);color:#20363b;margin:0 0 1.02em;text-align:justify;overflow-wrap:anywhere}
+p.question{color:var(--ink);font-weight:600}
+.divider{display:flex;align-items:center;justify-content:center;gap:7px;margin:35px 0}
+.divider b{width:4px;height:4px;background:var(--copper);border-radius:50%}.divider b:nth-child(2){width:6px;height:6px}
+.credit{border-top:1px solid #bfc8bf;margin-top:45px;padding:23px 0;font-size:14px;line-height:1.85;color:var(--sub)}
+.foot{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding-top:23px;font-size:14px;align-items:center}
+.foot a:last-child{color:var(--copper)}
+html[lang=en] article p{font-family:Georgia,serif;text-align:left;line-height:1.75;font-size:calc(var(--text) + 2px)}
+html[lang=en] h1{font:normal clamp(38px,4vw,58px)/1.06 Georgia;letter-spacing:-.035em}
+@media(min-width:801px){aside:has(details[open]){position:relative;top:0}aside:has(details[open]) ol{max-height:none}}
+@media(max-height:740px) and (min-width:801px){aside{position:static}}
+@media(max-width:960px){.frame{padding:54px 4% 75px;gap:5.6vw;grid-template-columns:26% minmax(0,1fr)}.imprint{font-size:3.5cqw}:root{--text:18px}}
+@media(max-width:800px){
+.bar{height:58px;padding:0 5%}.back{font-size:14px;gap:7px}.brand small{display:none}.controls{gap:12px;font-size:13px}
+.frame{display:block;padding:32px 6.1% 48px;max-width:685px}aside{display:grid;grid-template-columns:92px minmax(0,1fr);position:static;gap:0 24px;align-items:center;padding-bottom:30px;border-bottom:1px solid var(--line);margin-bottom:29px}
+.cover{grid-row:1/4;margin:0 0 0 3px;align-self:start}.asideFoot{font-size:12px;margin:0;grid-row:1;align-self:end}
+.contents{grid-row:3;border-bottom:0;grid-column:2;align-self:start}summary{min-height:38px;font-size:13px}
+.mobilebook{grid-row:2;font:600 19px/1.55 var(--book);margin:6px 0 12px}
+html[lang=en] .mobilebook{font:22px/1.1 Georgia}
+.chapter{font-size:12px}h1{font-size:clamp(25px,6.9vw,36px);margin:12px 0 13px}
+.by{font-size:13px;gap:9px;margin-bottom:25px}.by .badge{font-size:11px}
+article p{line-height:1.94}ol{max-height:none}li{font-size:13px;gap:6px}
+}
+@media(min-width:801px){.mobilebook{display:none}}
+@media(max-width:380px){.frame{padding:26px 5.4% 44px}aside{gap:0 17px;grid-template-columns:75px minmax(0,1fr)}.mobilebook{font-size:17px}#print{display:none}.controls{gap:4px}article p{font-size:calc(var(--text) - 1px)}}
+@media print{@page{size:A4;margin:23mm 26mm}body{background:white}header,aside,.foot{display:none}.frame{display:block;padding:0}article p,html[lang=en] article p{font-size:12pt;line-height:1.67;widows:2;orphans:2}.by{margin-bottom:20px}.credit{font-size:10pt}h1{font-size:21pt}}
+/* Reading layout and controls */
+:root{--book:"Noto Serif SC","Songti SC","STSong","Source Han Serif SC","SimSun",serif;--text:19px}
+article,aside,.brand{min-width:0}
+.frame{padding-top:clamp(45px,5.1vw,74px);column-gap:clamp(44px,7vw,104px)}
+.bar{height:68px}
+.brand .back,.controls button,#switch,.foot a{min-height:44px;display:inline-flex;align-items:center}
+.controls{gap:18px}
+#switch,.controls button{min-width:42px;justify-content:center}
+#switch{font-weight:600}
+#type[aria-pressed=true]{text-underline-offset:5px}
+header{background:#f9f7f1fa}
+#prog{transition:none}
+aside{top:110px}
+.by{margin-bottom:30px;padding-bottom:19px;border-bottom:1px solid var(--line)}
+article p{line-height:1.95;margin-bottom:.93em;text-wrap:pretty;text-align:left;overflow-wrap:break-word;line-break:strict}
+html[lang=en] article p{font-size:calc(var(--text) + 1px);line-height:1.74}
+article [lang] p:first-child{font-size:calc(var(--text) + 1px)}
+article [lang] p:nth-child(3){border-inline-start:2px solid #c07552;padding-inline-start:1em;margin-block:1.35em;color:var(--ink)}
+.divider{margin:2.1em 0}
+article>div[lang] p:last-of-type{margin-bottom:2.3em}
+.foot{padding:14px 0;flex-wrap:wrap}
+.asideFoot{color:var(--sub)}
+summary{font-weight:500}
+@media(min-width:801px) and (max-height:750px){aside{position:static}}
+@media(max-width:960px){:root{--text:18px}.frame{column-gap:5vw}}
+@media(max-width:800px){
+.bar{height:57px;padding:0 4.5%}
+.controls{gap:7px}
+#switch,.controls button{min-width:36px}
+.frame{padding:25px 5.8% 45px}
+aside{grid-template-columns:76px minmax(0,1fr);gap:0 20px;margin-bottom:24px;padding-bottom:21px}
+.asideFoot{font-size:12px}
+.mobilebook{font-size:clamp(16px,4.7vw,21px);margin:3px 0 6px;text-wrap:balance}
+html[lang=en] .mobilebook{font-size:20px;line-height:1.18}
+summary{min-height:42px}
+h1{margin-top:10px;margin-bottom:12px;font-size:clamp(24px,6.7vw,34px)}
+html[lang=en] h1{font-size:clamp(33px,8.2vw,42px);line-height:1.1}
+.by{margin-bottom:21px;padding-bottom:16px}
+article p{font-size:var(--text);line-height:1.88;margin-bottom:.94em}
+article [lang] p:first-child{font-size:var(--text)}
+html[lang=en] article p{font-size:calc(var(--text) + 1px);line-height:1.67}
+article [lang] p:nth-child(3){margin-block:1.2em;padding-inline-start:.85em}
+.divider{margin:1.9em 0}.foot{font-size:14px}
+}
+@media(max-width:380px){.frame{padding-inline:5.25%}.brand .back{gap:4px;font-size:13px}aside{grid-template-columns:60px minmax(0,1fr);gap:0 16px}.mobilebook{font-size:16px}.controls{gap:4px}article p{font-size:var(--text)}:root{--text:17px}}
+@media print{header,aside,.foot{display:none}article p,html[lang=en] article p,article [lang] p:first-child{font-size:12pt;line-height:1.65}.frame{padding:0}.by{margin-bottom:16px}h1,html[lang=en] h1{font-size:22pt}.divider{margin:16px 0;break-after:avoid}}
+
+
+@media(min-width:820px){article .zh p:nth-child(3){text-wrap:balance}}
+
+</style><style>
+h1>span{white-space:nowrap}
+article h2{font:600 clamp(21px,2vw,26px)/1.6 var(--book);margin:1.75em 0 .65em;break-after:avoid;scroll-margin-top:96px;text-wrap:balance}
+article h2:before{content:"";display:block;width:1.35em;height:2px;background:var(--copper);margin-bottom:.65em}
+.chapter{letter-spacing:.06em;gap:8px}.chapter:after{flex:1;max-width:52px}
+.contents a{min-height:36px;display:inline-flex;align-items:center}
+.contents li{padding:2px 0}.contents li i{margin-top:6px}
+.by{flex-wrap:wrap}
+@media print{article h2{font-size:15pt}.chapter:after,article h2:before{display:none}}
+</style></head>
+<body id="top"><header><div class="bar"><div class="brand"><a class="back" href="index.html#course"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 12H3m7-7-7 7 7 7"/></svg><span class="zh">铁男的奇思妙想</span><span class="en">Tienan’s Ideas</span></a><small><span class="zh">临床研究课</span><span class="en">Clinical research</span></small></div>
+<div class="controls"><button type="button" id="type" aria-label="放大正文" aria-pressed="false">Aa</button><button type="button" id="print"><span class="zh">打印</span><span class="en">Print</span></button></div></div><div id="prog"></div></header>
+<main class="frame"><aside>
+<div class="cover" aria-hidden="true"><div class="imprint"><span class="zh">及时雨工作室</span><span class="en">Jishiyu Studio</span><i></i><span class="zh">冯铁男</span><span class="en">Tienan Feng</span></div>
+<div class="bookname zh">临床研究，<br>从看病开始</div><div class="bookname en">Clinical Research<br>Begins at the<br>Bedside</div><svg class="etch" viewBox="0 0 400 316" width="400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" fill="none"><circle fill="#f16b42" cx="222" cy="150" r="68"/><path d="M222 51v31m0 136v48" stroke="#ecc580" stroke-width="1.5"/><path fill="#173e47" d="M-18 92Q134 115 218 228Q285 106 432 92V336H-18Z"/><path d="M-12 85.0 Q135.0 110.0 219.0 228.0 Q286.0 98.0 417 80.0" stroke="#ffedcc" stroke-width="1.30" opacity="1.00"/><path d="M-12 91.4 Q134.9 114.8 217.9 230.6 Q286.8 102.8 417 85.0" stroke="#ffedcc" stroke-width="1.29" opacity="0.98"/><path d="M-12 97.9 Q134.7 119.5 216.9 233.2 Q287.5 107.7 417 90.1" stroke="#ffedcc" stroke-width="1.27" opacity="0.96"/><path d="M-12 104.3 Q134.6 124.3 215.8 235.8 Q288.3 112.5 417 95.1" stroke="#ffedcc" stroke-width="1.26" opacity="0.94"/><path d="M-12 110.8 Q134.4 129.0 214.7 238.3 Q289.0 117.3 417 100.1" stroke="#ffedcc" stroke-width="1.24" opacity="0.93"/><path d="M-12 117.2 Q134.3 133.8 213.7 240.9 Q289.8 122.1 417 105.2" stroke="#ffedcc" stroke-width="1.23" opacity="0.91"/><path d="M-12 123.7 Q134.2 138.6 212.6 243.5 Q290.6 127.0 417 110.2" stroke="#ffedcc" stroke-width="1.21" opacity="0.89"/><path d="M-12 130.1 Q134.0 143.3 211.5 246.1 Q291.3 131.8 417 115.2" stroke="#ffedcc" stroke-width="1.20" opacity="0.87"/><path d="M-12 136.6 Q133.9 148.1 210.4 248.7 Q292.1 136.6 417 120.3" stroke="#ffedcc" stroke-width="1.18" opacity="0.85"/><path d="M-12 143.0 Q133.8 152.8 209.4 251.3 Q292.8 141.4 417 125.3" stroke="#ffedcc" stroke-width="1.17" opacity="0.83"/><path d="M-12 149.5 Q133.6 157.6 208.3 253.9 Q293.6 146.3 417 130.3" stroke="#ffedcc" stroke-width="1.16" opacity="0.81"/><path d="M-12 155.9 Q133.5 162.3 207.2 256.4 Q294.3 151.1 417 135.4" stroke="#ffedcc" stroke-width="1.14" opacity="0.80"/><path d="M-12 162.4 Q133.3 167.1 206.2 259.0 Q295.1 155.9 417 140.4" stroke="#ffedcc" stroke-width="1.13" opacity="0.78"/><path d="M-12 168.8 Q133.2 171.9 205.1 261.6 Q295.9 160.8 417 145.4" stroke="#ffedcc" stroke-width="1.11" opacity="0.76"/><path d="M-12 175.3 Q133.1 176.6 204.0 264.2 Q296.6 165.6 417 150.5" stroke="#ffedcc" stroke-width="1.10" opacity="0.74"/><path d="M-12 181.7 Q132.9 181.4 203.0 266.8 Q297.4 170.4 417 155.5" stroke="#ffedcc" stroke-width="1.08" opacity="0.72"/><path d="M-12 188.2 Q132.8 186.1 201.9 269.4 Q298.1 175.2 417 160.6" stroke="#ffedcc" stroke-width="1.07" opacity="0.70"/><path d="M-12 194.6 Q132.7 190.9 200.8 272.0 Q298.9 180.1 417 165.6" stroke="#ffedcc" stroke-width="1.05" opacity="0.68"/><path d="M-12 201.1 Q132.5 195.7 199.8 274.6 Q299.7 184.9 417 170.6" stroke="#ffedcc" stroke-width="1.04" opacity="0.66"/><path d="M-12 207.5 Q132.4 200.4 198.7 277.1 Q300.4 189.7 417 175.7" stroke="#ffedcc" stroke-width="1.02" opacity="0.65"/><path d="M-12 214.0 Q132.2 205.2 197.6 279.7 Q301.2 194.6 417 180.7" stroke="#ffedcc" stroke-width="1.01" opacity="0.63"/><path d="M-12 220.4 Q132.1 209.9 196.6 282.3 Q301.9 199.4 417 185.7" stroke="#ffedcc" stroke-width="1.00" opacity="0.61"/><path d="M-12 226.9 Q132.0 214.7 195.5 284.9 Q302.7 204.2 417 190.8" stroke="#ffedcc" stroke-width="0.98" opacity="0.59"/><path d="M-12 233.3 Q131.8 219.4 194.4 287.5 Q303.4 209.0 417 195.8" stroke="#ffedcc" stroke-width="0.97" opacity="0.57"/><path d="M-12 239.8 Q131.7 224.2 193.3 290.1 Q304.2 213.9 417 200.8" stroke="#ffedcc" stroke-width="0.95" opacity="0.55"/><path d="M-12 246.2 Q131.6 229.0 192.3 292.7 Q305.0 218.7 417 205.9" stroke="#ffedcc" stroke-width="0.94" opacity="0.53"/><path d="M-12 252.7 Q131.4 233.7 191.2 295.2 Q305.7 223.5 417 210.9" stroke="#ffedcc" stroke-width="0.92" opacity="0.52"/><path d="M-12 259.1 Q131.3 238.5 190.1 297.8 Q306.5 228.3 417 215.9" stroke="#ffedcc" stroke-width="0.91" opacity="0.50"/><path d="M-12 265.6 Q131.1 243.2 189.1 300.4 Q307.2 233.2 417 221.0" stroke="#ffedcc" stroke-width="0.89" opacity="0.48"/><path d="M-12 272.0 Q131.0 248.0 188.0 303.0 Q308.0 238.0 417 226.0" stroke="#ffedcc" stroke-width="0.88" opacity="0.46"/><path d="M-10 64 Q124 80 219 228 Q276 96 418 54" stroke="#f9e8c5" stroke-width="1.1" opacity="0.65"/><path d="M-10 58 Q124 74 219 228 Q276 88 418 47" stroke="#f9e8c5" stroke-width="1.1" opacity="0.56"/><path d="M-10 52 Q124 68 219 228 Q276 80 418 40" stroke="#f9e8c5" stroke-width="1.1" opacity="0.47"/><path d="M-10 46 Q124 62 219 228 Q276 72 418 33" stroke="#f9e8c5" stroke-width="1.1" opacity="0.38"/><path d="M-10 40 Q124 56 219 228 Q276 64 418 26" stroke="#f9e8c5" stroke-width="1.1" opacity="0.29"/></svg></div>
+<div class="mobilebook"><span class="zh">临床研究，从看病开始</span><span class="en">Clinical Research Begins at the Bedside</span></div>
+<details class="contents"><summary>本篇目录</summary><ol><li><i>01</i><a href="#part-1">还缺点什么呢？</a></li><li><i>02</i><a href="#part-2">我会做统计，还不收钱</a></li><li><i>03</i><a href="#part-3">一个格子和一整列</a></li><li><i>04</i><a href="#part-4">哎，讲到这儿又是一把辛酸泪</a></li></ol></details>
+<div class="asideFoot">临床研究课　我的临床研究日记</div></aside>
+<article><div class="chapter">第一章　从看病到做研究　　第一篇</div>
+<h1><span>我看了看表格，</span><span>觉得这事我也能做</span></h1>
+<div class="by"><a href="index.html#clinical-journey">冯铁男</a><span>约 4 分钟阅读</span><a class="badge" href="preface.html">回读序言</a></div>
+<div class="zh" lang="zh-CN" id="diary-body">
+<p>头一回看《新英格兰医学杂志》和《柳叶刀》上的文章，我觉得，哎，这样的文章还挺简单的啊。</p>
+<p>我哪来这么大的口气？</p>
+<p>我看了看人家的表格。</p>
+<h2 id="part-1">还缺点什么呢？</h2>
+<p>那时候我刚到同济大学做博士后。学了这么多年数学，能帮医生做点啥？说实话，我自己也不知道。</p>
+<p>我就想在《科学引文索引》收录的期刊上发篇文章。大家管这叫发 SCI。</p>
+<p>要发文章，第一步干什么？先看看人家的文章是怎么写的呗。</p>
+<p>这一看，表格挺简单，我应该也能做。还缺点什么呢？</p>
+<p>缺数据。</p>
+<p>没想到，数据一下子就来了好多。</p>
+<h2 id="part-2">我会做统计，还不收钱</h2>
+<p>序言里我说，仗着自己懂一点数学，我就主动去给医生帮忙。这话只说了一半。很多时候，是医生主动来找我的。</p>
+<p>他们知道我会做统计，还知道我不收钱。</p>
+<p>前一件事，可能跟我当时给医生上医学统计学课有点关系。</p>
+<p>有点数学底子，学起统计来确实快。可要把课讲清楚，得费点脑筋。比方说，这个数怎么算，几句话就讲完了。可办法那么多，为什么偏偏用这一个呢？</p>
+<p>我就喜欢多讲讲这个“为什么”。原理讲得通俗一点，学生听了也觉得蛮有趣的。</p>
+<p>就这么着，医生们带来了不少临床数据，我也开始跟他们一起写文章。临床上好多事情我不懂，算个平均数，总还难不倒我吧？</p>
+<h2 id="part-3">一个格子和一整列</h2>
+<p>就拿平均数打个比方。写进论文只占一个格子，算的时候却得看一整列。</p>
+<p>要是那一列里有好些格子空着呢？</p>
+<p>把有数的挑出来，算一下，快得很。可原来想算谁的，最后又算了谁的？</p>
+<p>那时候，医生拿来的数据，缺这缺那的情况蛮多的。还有件事，我一直有点想不明白。</p>
+<p>有时候统计做完了，结果跟预想的不一样，医生又把数据拿回去“回炉重造”了。这样得出来的结果，到底有多可信？我心里是打问号的。</p>
+<p>回过头来看，那时候大家都有很实际的打算。人家要毕业，我想留下来。我们可能都更关心一件事，能不能把一篇文章从头到尾做下来，发出去。</p>
+<p>现在讲起来，三言两语就讲完了。当时做起来，我可笨拙得很。也不知道该怎么做，就这么一点一点试，做了五年。</p>
+<p>我记得，那五年我一共发了五篇 SCI 文章，三篇跟临床有关，两篇研究的是医生培训。</p>
+<p>文章发了。我留下来了吗？</p>
+<h2 id="part-4">哎，讲到这儿又是一把辛酸泪</h2>
+<p>我是真想留在同济大学。可惜有一项人才条件没达到，没能留下来。后来机缘巧合，我去了上海交通大学医学院。</p>
+<p>有一位老师，我一直觉得她对我有知遇之恩。她带着我一起参与了临床研究中心建设的全过程。</p>
+<p>我也是到了这个时候，才第一次接触到临床研究的方法论。从医生想弄明白的一件事，到最后写在论文里的一个数，中间要做的那些事，我过去也零零散散地知道一些。跟着这位老师一起做下来，前前后后居然都串起来了。</p>
+<p>我一下就悟了。</p>
+<p>那你说，悟了以后，数据质量的问题就解决了？</p>
+<p>到今天，我还觉得这个问题没解决好。可我偏偏从那时候起，觉得这件事非常非常有趣。</p>
+<p>还拿刚才那一列数来说。等表交到我手上，我能问的是，这几格怎么空着？</p>
+<p>要是往前走几步，趁着病人还没来，咱们就能坐下来商量了。这个数干吗要记？谁来记？病人来这一趟，在什么地方、做哪件事的时候，最方便把它记下来？</p>
+<p>当年翻开杂志，我一眼就看中了人家那几张表。后来我最想弄明白的，倒是还没有那张表的时候，人家都做了些什么。</p>
+</div>
+<div class="foot"><a href="preface.html">← 阅读序言</a><a href="index.html#course">临床研究课</a><a href="#top">回到篇首 ↑</a></div>
+</article></main>
+<script>
+const $=q=>document.querySelector(q),r=document.documentElement;
+function progress(){$('#prog').style.width=Math.max(0,Math.min(100,100*scrollY/Math.max(1,r.scrollHeight-innerHeight)))+'%'}
+function paras(){return [...document.querySelectorAll(r.lang==='en'?'article .en[lang] p':'article .zh[lang] p')]}
+function keep(fn){
+ const old=paras(),y=$('header').getBoundingClientRect().bottom+26;
+ const i=old.findLastIndex(p=>p.getBoundingClientRect().top<=y);
+ const fraction=i>=0?(y-old[i].getBoundingClientRect().top)/old[i].offsetHeight:0;
+ const atEnd=scrollY+innerHeight>=r.scrollHeight-4;
+ fn();
+ if(atEnd)scrollTo(0,r.scrollHeight);
+ else if(i>=0){const now=paras()[i];scrollBy(0,now.getBoundingClientRect().top+now.offsetHeight*fraction-y)}
+ progress()
+}
+$('#type').onclick=()=>keep(()=>{const b=$('#type'),on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);r.style.setProperty('--text',on?'23px':'')});
+$('#print').onclick=()=>print();
+addEventListener('scroll',progress,{passive:true});addEventListener('resize',progress);$('details').addEventListener('toggle',progress);
+
+progress();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"78496a4e46e645728b961ffbdbc454c8"}'></script></body></html>
